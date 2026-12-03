@@ -1,0 +1,38 @@
+#header,
+#main,
+#footer {
+  text-align: center;
+}
+
+#header form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+#main ul {
+  width: 350px;
+  margin: 20px auto;
+  padding: 0;
+  list-style: none;
+}
+
+#main li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: left;
+}
+
+#main li span {
+  margin-right: 20px;
+}
+
+.completed span {
+  color: gray;
+  text-decoration: line-through;
+}
