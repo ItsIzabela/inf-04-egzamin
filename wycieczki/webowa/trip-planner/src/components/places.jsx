@@ -8,16 +8,17 @@ const places = [
 ];
 
 const Places = () => (
-  <div>
-    <h2>Places</h2>
-
+  <div className='container'>
+    <h2 className='text-center'>Places</h2>
+    <div className="d-flex flex-column align-items-center">
     {places.map((place) => (
-      <div key={place.number}>
+      <div key={place.number} className='col'>
         <h3>{place.name}</h3>
         <p>Cena: {place.price}</p>
         <img src={place.image} alt={place.name} width={170} height={100} />
       </div>
     ))}
+    </div>
   </div>
 );
 
