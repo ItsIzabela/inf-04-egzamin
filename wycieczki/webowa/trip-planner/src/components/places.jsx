@@ -12,7 +12,7 @@ const Places = () => (
     <h2 className='text-center'>Places</h2>
     <div className="d-flex flex-column align-items-center">
     {places.map((place) => (
-      <div key={place.number} className='col'>
+      <div key={place.number} className='col bg-info p-4 m-4 w-75 text-left rounded-pill'>
         <h3>{place.name}</h3>
         <p>Cena: {place.price}</p>
         <img src={place.image} alt={place.name} width={170} height={100} />
