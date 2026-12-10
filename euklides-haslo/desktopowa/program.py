@@ -70,10 +70,8 @@ class DanePracownika:
         if znaki_specjalne_val == True:
             self.zbior += znaki_specjalne
 
-        self.zbior_tablica = self.zbior.split()
-
         for n in range(znaki_val):
-            self.haslo += self.zbior_tablica[random.randint(0, len(self.zbior_tablica))]
+            self.haslo += random.choice(self.zbior)
 
         print(self.haslo)
 
